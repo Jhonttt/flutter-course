@@ -1,0 +1,18 @@
+# Repositorio del curso de Flutter - .gitignore raíz
+
+# Dart/Flutter build outputs
+build/
+.dart_tool/
+
+# IDE
+.idea/
+*.iml
+.metadata
+
+# OS generated files
+.DS_Thumbs
+Thumbs.db
+
+# Flutter specific
+android/local.properties
+ios/*.pbxproj.user
